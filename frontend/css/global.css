@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+body {
+
+    background: #16171d;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    height: 100vh;
+
+    overflow: hidden;
+}
+
+input,
+button {
+
+    border: none;
+
+    outline: none;
+
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+}

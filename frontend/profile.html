@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль</title>
+
+    <link rel="stylesheet" href="/css/profile.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link rel="stylesheet" href="/css/mobile.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo-circle"><img src="./assets/logo.svg" alt="Logo"></div>
+
+        <nav class="menu">
+
+            <a href="chat.html" title="Чаты" class="menu-item">
+                💬
+            </a>
+
+            <a href="friends.html" title="Друзья" class="menu-item">
+                👥
+            </a>
+
+            <a href="profile.html" title="Профиль" class="menu-item active">
+                👤
+            </a>
+
+             <div class="logout">
+
+            <button id="logoutBtn">
+                🚪
+            </button>
+
+        </div>
+        </nav>
+
+
+    </aside>
+
+    <main class="profile-container">
+        <div class="profile-card">
+            <div class="avatar-wrapper">
+
+                <img
+                    id="avatar"
+                    src="./assets/default-avatar.png"
+                    alt="Avatar"
+                >
+
+            </div>
+
+            <label
+                for="avatarInput"
+                class="avatar-select-btn"
+            >
+                Выбрать аватар
+            </label>
+
+            <input
+                type="file"
+                id="avatarInput"
+                accept="image/*"
+            >
+
+            <button id="uploadAvatarBtn">
+                Сохранить аватар
+            </button>
+
+            <div class="profile-info">
+
+                <div class="info-group">
+
+                    <span class="info-label">
+                        Никнейм
+                    </span>
+
+                    <h2 id="username">
+                        Username
+                    </h2>
+
+                </div>
+
+                <div class="info-group">
+
+                    <span class="info-label">
+                        Email
+                    </span>
+
+                    <p id="email">
+                        user@email.com
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+
+                    <h3 id="messagesCount">
+                        0
+                    </h3>
+
+                    <p>
+                        Сообщений
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3 id="friendsCount">
+                        0
+                    </h3>
+
+                    <p>
+                        Друзей
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3 id="chatsCount">
+                        0
+                    </h3>
+
+                    <p>
+                        Чатов
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</div>
+
+<script>
+
+document
+    .getElementById("logoutBtn")
+    .addEventListener(
+        "click",
+        () => {
+
+            localStorage.removeItem(
+                "token"
+            )
+
+            window.location.href =
+                "login.html"
+        }
+    )
+
+</script>
+
+<script src="/js/profile.js"></script>
+
+</body>
+</html>

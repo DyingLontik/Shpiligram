@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="stylesheet" href="/css/mobile.css">
+
+</head>
+<body>
+
+<div class="auth-page">
+
+    <!-- Левая панель с приветствием (десктоп) -->
+    <div class="auth-welcome">
+
+        <div class="auth-welcome-logo">
+            <img src="./assets/logo.svg" alt="Logo">
+        </div>
+
+        <h1 class="auth-welcome-title">Присоединяйтесь<br>к <span>Shpiligram</span></h1>
+
+        <p class="auth-welcome-text">
+            Создайте аккаунт за минуту и начните
+            общаться с друзьями прямо сейчас.
+        </p>
+
+        <div class="auth-welcome-features">
+            <div class="auth-feature">
+                <span class="auth-feature-icon">⚡</span>
+                <span>Быстрая регистрация</span>
+            </div>
+            <div class="auth-feature">
+                <span class="auth-feature-icon">💬</span>
+                <span>Мгновенные сообщения</span>
+            </div>
+            <div class="auth-feature">
+                <span class="auth-feature-icon">🔒</span>
+                <span>Безопасный обмен</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Правая панель с формой -->
+    <div class="auth-box">
+
+        <!-- Мобильное приветствие (скрыто на десктопе) -->
+        <div class="auth-mobile-welcome">
+            <div class="auth-mobile-logo">
+                <img src="./assets/logo.svg" alt="Logo">
+            </div>
+            <h1 class="auth-mobile-title">Присоединяйтесь<br>к <span>Shpiligram</span></h1>
+            <p class="auth-mobile-text">Создайте аккаунт за минуту</p>
+        </div>
+
+        <div class="auth-title">
+            Регистрация
+        </div>
+
+        <div class="auth-subtitle">
+            Зарегистрируйтесь в системе
+        </div>
+
+        <div class="auth-form">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <button onclick="register()">
+                Зарегистрироваться
+            </button>
+
+        </div>
+
+        <div class="auth-link">
+
+            Уже есть аккаунт?
+
+            <a href="/login.html">
+                Войти
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+
+</body>
+</html>
